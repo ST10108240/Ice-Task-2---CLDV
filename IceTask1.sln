@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IceTask1", "IceTask1\IceTask1.csproj", "{938A91ED-47C1-4ADD-8066-24B50A825258}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{938A91ED-47C1-4ADD-8066-24B50A825258}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{938A91ED-47C1-4ADD-8066-24B50A825258}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{938A91ED-47C1-4ADD-8066-24B50A825258}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{938A91ED-47C1-4ADD-8066-24B50A825258}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5209A7D9-A51D-4838-9DED-D7377B0E0650}
+	EndGlobalSection
+EndGlobal
